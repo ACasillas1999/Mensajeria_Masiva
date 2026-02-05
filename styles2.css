@@ -1,0 +1,319 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* Full viewport height */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.container {
+    width: 60%;
+    padding: 10px 30px;
+    background-color: white; /* Azul un poco más claro */
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px 0px rgba(0,0,0,0.5);
+    color: darkblue; /* Letras blancas */
+    text-align: center;
+}
+
+
+table, th, td {
+    border: 1px solid #005aa3;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #005aa3;
+    color: white;
+}
+
+button {
+
+    background-color: #005aa3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+button:hover {
+    background-color: #004080;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    width: 300px;
+}
+
+.search-box input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #005aa3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-box input[type="submit"]:hover {
+    background-color: #004080;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* styles.css */
+
+/* Fondo general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Fondo gris claro para contraste */
+    margin: 0;
+    padding: 0;
+}
+
+/* Imagen de fondo */
+.bg-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('http://unsplash.it/1200x800') center center no-repeat;
+    background-size: cover;
+    z-index: -1; /* Asegura que la imagen de fondo esté detrás del contenido */
+}
+
+.bg-img:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-image: linear-gradient(to bottom right, #216321, #1100ff);
+    opacity: 0.7;
+    z-index: -1; /* Asegura que el gradiente esté detrás del contenido */
+}
+
+/* Overlay para dar contraste */
+.overlay {
+    background: rgba(0, 0, 0, 0.5); /* Overlay negro con opacidad */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Asegura que el overlay esté detrás del contenido */
+}
+
+.header {
+    background-image: linear-gradient(to top right, rgba(45, 114, 38, 0.5), rgba(91, 34, 145, 0.5));
+    /* Alternativamente, usa solo un color sólido con opacidad si prefieres */
+    /* background-color: rgba(117, 44, 185, 0.7); */
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+
+.header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li {
+    display: inline;
+    margin-right: 10px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar .corner-left-bottom a {
+    background-color: #ff6600; /* Naranja para el botón de volver */
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Formulario */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    position: relative; /* Asegura que el formulario esté sobre el fondo */
+    z-index: 1;
+}
+
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #28a745; /* Verde para el botón de enviar */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button {
+    background-color: #28a745; /* Color de fondo */
+    color: white; /* Color del texto */
+    border: none; /* Sin borde */
+    padding: 10px 20px; /* Espaciado interno */
+    font-size: 16px; /* Tamaño de la fuente */
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer; /* Cambiar el cursor al pasar sobre el botón */
+    transition: background-color 0.3s ease; /* Transición suave */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra */
+    display: block; /* Convertir en bloque */
+    margin-left: 70%; /* Mueve el botón a la derecha */
+    margin-top: 20px; /* Margen superior */
+}
+
+button:hover {
+    background-color: #218838; /* Color de fondo al hacer hover */
+}
+
+button:active {
+    background-color: #008031; /* Color de fondo al presionar */
+}
+
+
+input[type="submit"]:hover {
+    background-color: #218838; /* Verde oscuro en hover */
+}
+
+#participantes-info {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #ff6600; /* Naranja para el texto de participantes */
+}
+
+/* Botones adicionales */
+.button {
+    background-color: #005aa3; /* Azul para botones adicionales */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.button:hover {
+    background-color: #003d7a; /* Azul oscuro en hover */
+}
+
+/* Botones específicos */
+.logout-button {
+    background-color: #ff6600; /* Naranja para el botón de cerrar sesión */
+}
+
+.logout-button:hover {
+    background-color: #e65c00; /* Naranja oscuro en hover */
+}
+
+.consult-button {
+    background-color: #28a745; /* Verde para el botón de consultar participantes */
+}
+
+.consult-button:hover {
+    background-color: #218838; /* Verde oscuro en hover */
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #d3d3d3;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px; /* Esquinas redondeadas */
+    box-sizing: border-box; /* Incluye padding y border en el ancho total del input */
+}
+
+form input[type="submit"] {
+    background-color: #005aa3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px; /* Esquinas redondeadas */
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #004080;
+}
